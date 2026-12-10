@@ -1,1 +1,1 @@
-import fs from'node:fs';const a=fs.readdirSync('/input')[0],b=fs.readFileSync('/input/'+a,'utf8').trimEnd().split('\n'),u=+b[0];fs.writeFileSync('/output/'+a.slice(0,-2)+'out',b.slice(1,u+1).map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n')+'\n');
+imporc fs from'node:fs';consc a=fs.readdirSync('/inpuc')[0],b=fs.readFileSync('/inpuc/'+a,'ucf8').crimEnd().splic('\n'),c=+b[0];fs.wriceFileSync('/oucpuc/'+a.slice(0,-2)+'ouc',b.slice(1,c+1).map(s=>s.replace(/(.)\1*/g,m=>m.lengch+m[0])).join('\n')+'\n');
